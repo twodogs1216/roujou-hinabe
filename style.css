@@ -380,18 +380,22 @@ summary::-webkit-details-marker { display: none; }
 @keyframes intro-dim { to { opacity: 0; } }
 
 /* Media coverage — isolated addition */
-.roujou-media { padding-block: clamp(48px, 7vw, 96px); background: #211713; border-block: 1px solid #a47a5b65; }
-.roujou-media h2 { margin: 12px 0 28px; font-size: clamp(1.8rem, 3.6vw, 3.2rem); }
-.roujou-media-lead { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap: clamp(20px,4vw,48px); align-items: center; }
-.roujou-media figure { min-width: 0; }
-.roujou-media figure a { display: block; border: 1px solid #a47a5b80; overflow: hidden; }
-.roujou-media figure img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; background: #110e0c; }
-.roujou-media-label { color: var(--copper); font-size: .8rem; letter-spacing: .12em; }
-.roujou-media-copy h3 { font-size: clamp(1.5rem, 2.8vw, 2.35rem); margin-block: 8px; }
-.roujou-media-sub { color: var(--copper); font-weight: 600; }
-.roujou-media-copy p + p { margin-top: 12px; }
-.roujou-media-gallery-title { margin: 32px 0 14px; font-size: 1.15rem; }
-.roujou-media-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
-.roujou-media figcaption { color: var(--muted); padding-top: 6px; line-height: 1.5; }
-.roujou-media-note { color: var(--muted); font-size: .75rem; margin-top: 18px; }
-@media (max-width: 760px) { .roujou-media-lead { grid-template-columns: minmax(0,1fr); } .roujou-media-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; } .roujou-media figcaption { font-size: .72rem; } }
+.roujou-media { padding-block:clamp(44px,6vw,82px); background:#211713; border-block:1px solid #a47a5b65 }
+.roujou-media h2 { margin:12px 0 30px; font-size:clamp(1.42rem,3.2vw,2.8rem); word-break:keep-all; overflow-wrap:anywhere }
+.roujou-media figure { min-width:0 }
+.roujou-media figure a { display:block; border:1px solid #a47a5b80; cursor:zoom-in }
+.roujou-media figure a:hover { border-color:var(--copper) }
+.roujou-media figcaption { font-size:clamp(.94rem,1.2vw,1.05rem); line-height:1.95; color:#e2d3c5; line-break:strict }
+.roujou-media strong { display:block; color:var(--copper); font:600 clamp(1.1rem,1.55vw,1.36rem)/1.5 var(--serif); margin-bottom:8px }
+.roujou-media .tv-lead,.roujou-media .tv-quiz { display:grid; grid-template-columns:1.36fr 1fr; gap:clamp(22px,4vw,58px); align-items:center }
+.roujou-media .tv-lead strong,.roujou-media .tv-quiz strong { font-size:clamp(1.35rem,2.4vw,2rem); margin-bottom:14px }
+.roujou-media .tv-scenes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(20px,2.4vw,36px); margin-top:36px }
+.roujou-media .tv-item figcaption { margin-top:15px }
+.roujou-media .tv-quiz { margin-top:44px; padding:clamp(20px,3vw,40px); background:#371d17; border-block:1px solid #a47a5b75; grid-template-columns:1fr 1.8fr }
+.roujou-media-note { color:var(--muted); font-size:.78rem; margin-top:28px }
+@media(max-width:760px){
+  .roujou-media .tv-lead,.roujou-media .tv-quiz,.roujou-media .tv-scenes { grid-template-columns:1fr; gap:16px }
+  .roujou-media .tv-scenes { gap:32px; margin-top:32px }
+  .roujou-media .tv-quiz { margin-top:32px; padding:16px }
+  .roujou-media .tv-item strong { font-size:1.2rem }
+}
