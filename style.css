@@ -389,13 +389,17 @@ summary::-webkit-details-marker { display: none; }
 .roujou-media .tv-watch:hover { background:#bb4030; }
 .roujou-media .tv-invite .tv-watch { width:100%; margin:10px 0 5px; }
 .roujou-media small,.roujou-media .tv-end p { font-size:.79rem; color:var(--muted); display:block; }
-.roujou-media .tv-stories { margin-block:clamp(38px,5vw,72px); }
+.roujou-media .tv-stories { margin-block:clamp(30px,4vw,56px); }
 .roujou-media figure { display:flex; align-items:center; gap:clamp(28px,5vw,78px); }
-.roujou-media figure+figure { margin-top:clamp(52px,7vw,100px); }
+.roujou-media figure+figure { margin-top:clamp(38px,5vw,72px); }
 .roujou-media figure:nth-child(even) { flex-direction:row-reverse; }
-.roujou-media figure a { flex:0 0 51%; position:relative; display:block; cursor:zoom-in; }
-.roujou-media figure a::before { content:""; position:absolute; inset:10px -10px -10px 10px; border:1px solid #bc865b89; pointer-events:none; }
-.roujou-media figure:nth-child(even) a::before { inset:10px 10px -10px -10px; }
+.roujou-media .tv-pair { flex:0 0 52%; display:flex; gap:3%; align-items:flex-end; }
+.roujou-media .tv-pair a:first-child { width:60%; margin-bottom:6%; }
+.roujou-media .tv-pair a:last-child { width:37%; }
+.roujou-media figure:nth-child(even) .tv-pair { flex-direction:row-reverse; }
+.roujou-media figure a { position:relative; display:block; cursor:zoom-in; }
+.roujou-media figure a::before { content:""; position:absolute; inset:6px -6px -6px 6px; border:1px solid #bc865b89; pointer-events:none; }
+.roujou-media figure:nth-child(even) a::before { inset:6px 6px -6px -6px; }
 .roujou-media figure img { position:relative; aspect-ratio:16/9; }
 .roujou-media .tv-chapter { color:var(--copper); display:flex; gap:14px; align-items:center; font-size:.84rem; letter-spacing:.06em; line-height:1.5; }
 .roujou-media .tv-chapter span { font:italic 1.65rem/1 Georgia,serif; padding-right:13px; border-right:1px solid #ba89666e; }
@@ -408,8 +412,10 @@ summary::-webkit-details-marker { display: none; }
  .roujou-media .tv-invite,.roujou-media .tv-end p { margin-top:16px; }
  .roujou-media .tv-invite,.roujou-media .tv-end .tv-watch { width:min(100%,440px); }
  .roujou-media figure,.roujou-media figure:nth-child(even) { display:block; }
- .roujou-media figure a { width:92%; }
- .roujou-media figure:nth-child(even) a { margin-left:auto; }
+ .roujou-media .tv-pair { width:97%; }
+ .roujou-media .tv-pair a:first-child { width:55%; }
+ .roujou-media .tv-pair a:last-child { width:42%; }
+ .roujou-media figure:nth-child(even) .tv-pair { margin-left:auto; }
  .roujou-media figcaption { width:95%; margin:30px 0 0 auto; font-size:1rem; }
  .roujou-media figure:nth-child(even) figcaption { margin-inline:0 auto; }
  .roujou-media figure:nth-child(even) .tv-chapter { justify-content:flex-end; }
