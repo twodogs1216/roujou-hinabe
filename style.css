@@ -378,3 +378,20 @@ summary::-webkit-details-marker { display: none; }
 }
 @keyframes intro-opacity { from { opacity: 0; } to { opacity: 1; } }
 @keyframes intro-dim { to { opacity: 0; } }
+
+/* Media coverage — isolated addition */
+.roujou-media { padding-block: clamp(48px, 7vw, 96px); background: #211713; border-block: 1px solid #a47a5b65; }
+.roujou-media h2 { margin: 12px 0 28px; font-size: clamp(1.8rem, 3.6vw, 3.2rem); }
+.roujou-media-lead { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap: clamp(20px,4vw,48px); align-items: center; }
+.roujou-media figure { min-width: 0; }
+.roujou-media figure a { display: block; border: 1px solid #a47a5b80; overflow: hidden; }
+.roujou-media figure img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; background: #110e0c; }
+.roujou-media-label { color: var(--copper); font-size: .8rem; letter-spacing: .12em; }
+.roujou-media-copy h3 { font-size: clamp(1.5rem, 2.8vw, 2.35rem); margin-block: 8px; }
+.roujou-media-sub { color: var(--copper); font-weight: 600; }
+.roujou-media-copy p + p { margin-top: 12px; }
+.roujou-media-gallery-title { margin: 32px 0 14px; font-size: 1.15rem; }
+.roujou-media-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
+.roujou-media figcaption { color: var(--muted); padding-top: 6px; line-height: 1.5; }
+.roujou-media-note { color: var(--muted); font-size: .75rem; margin-top: 18px; }
+@media (max-width: 760px) { .roujou-media-lead { grid-template-columns: minmax(0,1fr); } .roujou-media-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; } .roujou-media figcaption { font-size: .72rem; } }
